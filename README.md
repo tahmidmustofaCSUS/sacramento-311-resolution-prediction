@@ -1,1 +1,5 @@
-# sacramento-311-resolution-prediction
+Using public operational records from the City of Sacramento's 311 Customer Service System (Sacramento 311 Calls View Current dataset on the City of Sacramento Open Data Portal), this project predicts service request resolution time across a random sample of closed work orders. Specifically, we evaluated how accurately resolution duration can be predicted, and whether knowing the citizen's intake channel improves predictive performance, alongside operational predictors including request category, council district, weekend submission timing, and daily department open backlog. We explored and prepared the data, partitioned it into training and holdout sets, compared Multiple Linear Regression (including variable selection and regularization) and k-Nearest Neighbors against a naive benchmark using holdout RMSE and MAE, and translated the results into resource allocation recommendations for municipal operations managers.
+
+Here is the link to the dataset: https://data.cityofsacramento.org/datasets/5b9a9448663f41b1898643b6d91201c4/explore?location=38.570000%2C-121.432000%2C10
+
+This dataset is very large, but this should be OK since we did a simple random sample of 25,000 records.
